@@ -129,7 +129,10 @@
     }
   },
   "cli": {
-    "schematicCollections": ["@ionic/angular-toolkit"]
+    "schematicCollections": [
+      "@ionic/angular-toolkit"
+    ],
+    "analytics": "eace30de-0c43-4e48-8b1c-eebe2fdc0ee9"
   },
   "schematics": {
     "@ionic/angular-toolkit:component": {
